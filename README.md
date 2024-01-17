@@ -1,6 +1,6 @@
 # IDATx1005 Systemutvikling
 
-#TODO: Mention something about work contract
+# !!TODO: Mention something about work contract!!
 
 
 ## Getting started
