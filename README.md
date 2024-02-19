@@ -18,7 +18,7 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 cd existing_repo
 git remote add origin https://gitlab.stud.idi.ntnu.no/gruppa-group/idatx1005-systemutvikling.git
 git branch -M main
-git push -uf origin main
+git push origin main
 ```
 
 ## Integrate with your tools
